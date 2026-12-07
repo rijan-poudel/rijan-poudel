@@ -1,39 +1,30 @@
-<h1 align="center">Rijan Poudel</h1>
-<p align="center">Software engineering student &nbsp;·&nbsp; Nepal</p>
+<img src="./portfolio-assets/editorial.svg" width="900" alt="Rijan Poudel — software engineering in Nepal. Building for everyday life.">
 
-<p align="center">
-  I like building things that make everyday life a little easier.
-</p>
+I'm a Computer Systems Engineering student who enjoys making useful software. Currently exploring full-stack development and open to junior engineering opportunities.
 
-<p align="center">
-  <a href="https://linkedin.com/in/rijan-poudel-708254269">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:contact@rijan-poudel.com.np">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/rijan-poudel?tab=repositories">Projects</a>
-</p>
+[LinkedIn ↗](https://linkedin.com/in/rijan-poudel-708254269) &nbsp; / &nbsp; [Email ↗](mailto:contact@rijan-poudel.com.np) &nbsp; / &nbsp; [All projects ↗](https://github.com/rijan-poudel?tab=repositories)
 
-<br>
+### Selected work
 
-### What I'm building
+**01 &nbsp; [Kirana](https://github.com/rijan-poudel/Kirana)**  
+Stock management and billing for everyday shopkeeping.
 
-**[Kirana ↗](https://github.com/rijan-poudel/Kirana)** — Software for everyday shopkeeping, from stock management to billing.
+**02 &nbsp; [The No Series](https://github.com/rijan-poudel/The-No-Series)**  
+Making banking products and fees easier to understand.
 
-**[The No Series ↗](https://github.com/rijan-poudel/The-No-Series)** — Making banking fees and products easier to understand in Nepal.
+**03 &nbsp; [thaha](https://github.com/rijan-poudel/thaha)**  
+Exploring transparent college discovery in Nepal.
 
-**[thaha ↗](https://github.com/rijan-poudel/thaha)** — Exploring a more transparent way to discover colleges.
+**04 &nbsp; [Clacky](https://github.com/rijan-poudel/apple-clock-Widget)**  
+A small desktop widget for the passage of time.
 
-**[UNO ↗](https://github.com/rijan-poudel/UNO)** — A multiplayer card-game experiment.
+[More work and engineering notes →](./ENGINEERING.md)
 
-**[Clacky ↗](https://github.com/rijan-poudel/apple-clock-Widget)** — A small desktop widget for the passage of time.
+<sub>TypeScript · React · Next.js · Python · SQLite · Supabase</sub>
 
-[More projects and engineering details →](./ENGINEERING.md)
-
-### Currently
-
-Studying Computer Systems Engineering, building with TypeScript and React, and looking for junior software engineering opportunities.
-
-<br>
+### A little progress each day
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-light.svg" alt="Animated GitHub contribution calendar" width="960">
+  <img src="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-light.svg" alt="Animated GitHub contribution calendar" width="900">
 </picture>
