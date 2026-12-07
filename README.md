@@ -34,6 +34,16 @@ An offline-first desktop and web application for Nepali retailers, with inventor
 | [**Timi ↗**](https://github.com/rijan-poudel/timi) | A multi-provider AI chat interface with configurable models and local chat state. |
 | [**Clacky ↗**](https://github.com/rijan-poudel/apple-clock-Widget) | A compact macOS desktop clock widget with interactive time and battery complications. |
 
+## For technical reviewers
+
+| Engineering topic | Where to explore |
+| :--- | :--- |
+| Local-first inventory and transactional data | [Kirana schema](https://github.com/rijan-poudel/Kirana/blob/main/prisma/schema.prisma) |
+| Financial data provenance and editorial review | [The No Series operations](https://github.com/rijan-poudel/The-No-Series/blob/main/docs/operations.md) |
+| Data boundaries and planned authorization | [thaha architecture](https://github.com/rijan-poudel/thaha/blob/main/docs/architecture.md) |
+| Multiplayer state and duplicate-action handling | [UNO architecture](https://github.com/rijan-poudel/UNO/blob/main/docs/ARCHITECTURE.md) |
+| Provider integration and client-side tradeoffs | [Timi architecture and limitations](https://github.com/rijan-poudel/timi#architecture) |
+
 ## How I work
 
 - **Product thinking:** start with a practical user problem, not a framework.
