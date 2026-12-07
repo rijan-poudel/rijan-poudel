@@ -11,7 +11,7 @@ I'm a Computer Systems Engineering student and product-focused developer based i
 | [**thaha**](https://github.com/rijan-poudel/thaha) | College discovery and student community platform for Nepal, designed around evidence and review integrity. |
 | [**Timi**](https://github.com/rijan-poudel/timi) | Multi-provider LLM chat interface built with Next.js and TypeScript. |
 | [**Clacky**](https://github.com/rijan-poudel/apple-clock-Widget) | A desktop clock widget for Übersicht, exploring compact interfaces and useful complications. |
-| [**WeAreCars**](https://github.com/rijan-poudel/WeAreCarsRentalSystem_Tkinter) | Python desktop rental management application with documented architecture. |
+| [**UNO**](https://github.com/rijan-poudel/UNO) | A browser card-game project exploring real-time multiplayer rooms, game-state validation and automated network checks. |
 
 ## Toolbox
 
