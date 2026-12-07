@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="Rijan Poudel — software engineering, Nepal">
+<rect width="900" height="180" fill="#111916"/>
+<g fill="none" stroke="#30483b" stroke-width="1.2">
+<path d="M570 180 665 65 700 102 754 38 865 180"/>
+<path d="M610 180 675 101 700 128 754 66 840 180"/>
+<path d="M650 180 684 139 700 153 754 97 815 180"/>
+<path d="M713 180 754 130 791 180"/>
+</g>
+<circle cx="754" cy="38" r="3" fill="#b5d9ac"/>
+<text x="34" y="40" fill="#b5d9ac" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">NEPAL / SOFTWARE ENGINEERING</text>
+<text x="31" y="112" fill="#f4f1e7" font-family="Georgia,serif" font-size="61">Rijan Poudel.</text>
+<text x="35" y="146" fill="#c1cec4" font-family="Arial,sans-serif" font-size="19">Building for everyday life.</text>
+</svg>
