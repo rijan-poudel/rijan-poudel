@@ -1,6 +1,9 @@
 name: Contribution snake
 on:
   workflow_dispatch:
+  push:
+    branches: [portfolio/profile-makeover]
+    paths: ['.github/workflows/contribution-snake.yml']
   schedule:
     - cron: '27 3 * * 1'
 permissions:
