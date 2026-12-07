@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Rijan Poudel — software engineering and product design">
+<rect width="960" height="240" rx="16" fill="#11181c"/>
+<path d="M40 42H920M40 198H920" stroke="#34434a"/>
+<circle cx="48" cy="24" r="4" fill="#a5d6b5"/><text x="61" y="29" fill="#c4cfcb" font-family="monospace" font-size="12" letter-spacing="2">NEPAL / SOFTWARE ENGINEERING</text>
+<text x="40" y="116" fill="#f0f5f2" font-family="system-ui, sans-serif" font-size="58" font-weight="650">Rijan Poudel</text>
+<text x="43" y="153" fill="#a5d6b5" font-family="system-ui, sans-serif" font-size="23">Building useful software with care.</text>
+<text x="43" y="222" fill="#c4cfcb" font-family="monospace" font-size="12" letter-spacing="1">PRODUCT DESIGN     /     WEB ENGINEERING     /     OPEN SOURCE</text>
+</svg>

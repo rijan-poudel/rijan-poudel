@@ -1,0 +1,29 @@
+name: Profile documentation checks
+on:
+  pull_request:
+    paths: ['README.md', 'portfolio-assets/**', '.github/workflows/profile-check.yml']
+  push:
+    branches: [main, portfolio/profile-makeover]
+    paths: ['README.md', 'portfolio-assets/**', '.github/workflows/profile-check.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Validate local profile assets
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, xml.etree.ElementTree as ET
+          readme = pathlib.Path('README.md').read_text()
+          for src in re.findall(r'src="(\./portfolio-assets/[^"]+)"', readme):
+              path = pathlib.Path(src)
+              assert path.is_file(), f'Missing asset: {path}'
+              ET.parse(path)
+          for path in pathlib.Path('portfolio-assets').glob('*.svg'):
+              ET.parse(path)
+          assert 'yourusername' not in readme
+          print('Profile assets and placeholder check passed.')
+          PY
