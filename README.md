@@ -1,54 +1,60 @@
-<img src="./portfolio-assets/header.svg" width="960" alt="Rijan Poudel — Building useful software with care.">
+# Hi, I'm Rijan Poudel.
 
-I'm a Computer Systems Engineering student and product-focused developer based in Nepal. I build interfaces and applications around real-world problems, with an interest in reliable data, thoughtful design and maintainable software.
+### Software engineering student · Full-stack developer · Nepal
 
-## Selected work
+I enjoy turning everyday problems into software that people can actually use. My work spans local-first business software, bilingual web products, data integrity and interactive interfaces.
 
-| Project | What I'm building |
-| --- | --- |
-| [**Kirana**](https://github.com/rijan-poudel/Kirana) | Offline-first shop management: inventory, purchase and sales workflows, and credit ledgers for small businesses. |
-| [**The No Series**](https://github.com/rijan-poudel/The-No-Series) | Evidence-first comparison of Nepali bank products and fees, with transparent verification requirements. |
-| [**thaha**](https://github.com/rijan-poudel/thaha) | College discovery and student community platform for Nepal, designed around evidence and review integrity. |
-| [**Timi**](https://github.com/rijan-poudel/timi) | Multi-provider LLM chat interface built with Next.js and TypeScript. |
-| [**Clacky**](https://github.com/rijan-poudel/apple-clock-Widget) | A desktop clock widget for Übersicht, exploring compact interfaces and useful complications. |
-| [**UNO**](https://github.com/rijan-poudel/UNO) | A browser card-game project exploring real-time multiplayer rooms, game-state validation and automated network checks. |
+**Open to junior software engineering, full-stack development and internship opportunities.**
 
-## Toolbox
+[LinkedIn](https://linkedin.com/in/rijan-poudel-708254269) · [Email me](mailto:contact@rijan-poudel.com.np) · [Explore my repositories](https://github.com/rijan-poudel?tab=repositories)
 
-**Languages:** TypeScript · JavaScript · Python · HTML · CSS
+---
 
-**Application development:** React · Next.js · Tailwind CSS · Tkinter
+## Start here
 
-**Data and tooling:** SQLite · Prisma · Supabase · Git · GitHub Actions · Figma
+### [Kirana ↗](https://github.com/rijan-poudel/Kirana)
 
-## Current focus
+**Helping small shops know what is in stock, what sold and what needs ordering.**
 
-- Building practical products for people and businesses in Nepal.
-- Improving software reliability, accessibility, testing and documentation.
-- Learning through open-source projects and deliberate engineering practice.
+An offline-first desktop and web application for Nepali retailers, with inventory workflows, billing, customer credit, supplier orders and English/Nepali support.
 
-## Open source
+[<img src="https://raw.githubusercontent.com/rijan-poudel/Kirana/main/docs/screenshots/stock-overview.png" width="100%" alt="Kirana stock overview showing a demonstration catalogue, shortages and recent movements">](https://github.com/rijan-poudel/Kirana)
 
-[Cashiro](https://github.com/rijan-poudel/Cashiro) — my fork of a finance tracker. My existing work includes exploring Nepali banking support; upstream ownership and attribution remain with the original project.
+`TypeScript` · `Next.js` · `Prisma` · `SQLite`
 
-## Activity
+[Source & setup](https://github.com/rijan-poudel/Kirana) · [More screenshots](https://github.com/rijan-poudel/Kirana#see-the-application) · [Releases](https://github.com/rijan-poudel/Kirana/releases)
 
-<img src="./portfolio-assets/repository-snapshot.svg" width="960" alt="34 public repositories, 27 non-forks. TypeScript, JavaScript, HTML and PHP are among the primary repository languages.">
+### More things I've built
 
-*Snapshot: 7 December 2026. Language counts are based on the primary language of non-fork public repositories, not lines of code.*
+| Project | Problem & engineering focus |
+| :--- | :--- |
+| [**The No Series ↗**](https://github.com/rijan-poudel/The-No-Series) | Make unfamiliar bank fees easier to understand. Bilingual data-driven comparisons, typed calculations and evidence review. No approved financial offers published yet. |
+| [**thaha ↗**](https://github.com/rijan-poudel/thaha) | Help students explore colleges without opaque rankings. Evidence-labelled interfaces, search, data-access boundaries and planned Supabase persistence; currently demo data. |
+| [**UNO ↗**](https://github.com/rijan-poudel/UNO) | Explore multiplayer engineering through a card game: Socket.IO rooms, server-authoritative state, private hands and reconnect behavior. |
+| [**Timi ↗**](https://github.com/rijan-poudel/timi) | A multi-provider AI chat interface with configurable models and local chat state. |
+| [**Clacky ↗**](https://github.com/rijan-poudel/apple-clock-Widget) | A compact macOS desktop clock widget with interactive time and battery complications. |
 
+## How I work
+
+- **Product thinking:** start with a practical user problem, not a framework.
+- **Engineering:** care about data correctness, clear architecture, automated checks and maintainability.
+- **Design:** build intuitive interfaces with attention to small details, responsiveness and accessibility.
+
+**Tools I use**  
+TypeScript · JavaScript · Python · React · Next.js · Tailwind CSS · SQLite · Prisma · Supabase · Git · GitHub Actions
+
+I'm studying Computer Systems Engineering and learning by building, testing and improving real projects.
+
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-dark.svg">
   <img src="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-light.svg" alt="Animated visualization of my GitHub contribution calendar" width="960">
 </picture>
 
-*Contribution animation generated from GitHub's contribution calendar.*
+[See my GitHub activity](https://github.com/rijan-poudel) · [Browse all projects](https://github.com/rijan-poudel?tab=repositories)
 
-Explore my [public repositories](https://github.com/rijan-poudel?tab=repositories) and [GitHub contribution history](https://github.com/rijan-poudel).
+---
 
-## Get in touch
-
-[LinkedIn](https://linkedin.com/in/rijan-poudel-708254269) · [Email](mailto:contact@rijan-poudel.com.np)
-
-I'm interested in building useful software, learning from engineering teams and collaborating on thoughtful products.
+**Let's build something useful.**  
+[Get in touch](mailto:contact@rijan-poudel.com.np) · [Connect on LinkedIn](https://linkedin.com/in/rijan-poudel-708254269)
