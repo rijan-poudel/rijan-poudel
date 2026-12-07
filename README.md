@@ -15,7 +15,10 @@ Making banking products and fees easier to understand.
 **03 &nbsp; [thaha](https://github.com/rijan-poudel/thaha)**  
 Exploring transparent college discovery in Nepal.
 
-**04 &nbsp; [Clacky](https://github.com/rijan-poudel/apple-clock-Widget)**  
+**04 &nbsp; [UNO](https://github.com/rijan-poudel/UNO)**  
+A real-time multiplayer card game with private rooms and reconnect support.
+
+**05 &nbsp; [Clacky](https://github.com/rijan-poudel/apple-clock-Widget)**  
 A small desktop widget for the passage of time.
 
 [More work and engineering notes →](./ENGINEERING.md)
