@@ -7,16 +7,16 @@ I'm a Computer Systems Engineering student who enjoys making useful software. Cu
 ### Selected work
 
 **01 &nbsp; [Kirana](https://github.com/rijan-poudel/Kirana)**  
-Stock management and billing for everyday shopkeeping.
+Stock management and billing for everyday shopkeeping. [Engineering notes →](https://github.com/rijan-poudel/Kirana/blob/main/docs/CASE_STUDY.md)
 
 **02 &nbsp; [The No Series](https://github.com/rijan-poudel/The-No-Series)**  
-Making banking products and fees easier to understand.
+Making banking products and fees easier to understand. [Engineering notes →](https://github.com/rijan-poudel/The-No-Series/blob/main/docs/CASE_STUDY.md)
 
 **03 &nbsp; [thaha](https://github.com/rijan-poudel/thaha)**  
 Exploring transparent college discovery in Nepal.
 
 **04 &nbsp; [UNO](https://github.com/rijan-poudel/UNO)**  
-A real-time multiplayer card game with private rooms and reconnect support.
+A real-time multiplayer card game with private rooms and reconnect support. [Engineering notes →](https://github.com/rijan-poudel/UNO/blob/main/docs/CASE_STUDY.md)
 
 **05 &nbsp; [Clacky](https://github.com/rijan-poudel/apple-clock-Widget)**  
 A small desktop widget for the passage of time.
