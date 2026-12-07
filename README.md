@@ -33,6 +33,11 @@ I'm a Computer Systems Engineering student and product-focused developer based i
 
 ## Activity
 
+<img src="./portfolio-assets/repository-snapshot.svg" width="960" alt="34 public repositories, 27 non-forks. TypeScript, JavaScript, HTML and PHP are among the primary repository languages.">
+
+*Snapshot: 7 December 2026. Language counts are based on the primary language of non-fork public repositories, not lines of code.*
+
+
 Explore my [public repositories](https://github.com/rijan-poudel?tab=repositories) and [GitHub contribution history](https://github.com/rijan-poudel).
 
 ## Get in touch
