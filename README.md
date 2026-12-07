@@ -38,6 +38,13 @@ I'm a Computer Systems Engineering student and product-focused developer based i
 *Snapshot: 7 December 2026. Language counts are based on the primary language of non-fork public repositories, not lines of code.*
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rijan-poudel/rijan-poudel/contribution-assets/snake-light.svg" alt="Animated visualization of my GitHub contribution calendar" width="960">
+</picture>
+
+*Contribution animation generated from GitHub's contribution calendar.*
+
 Explore my [public repositories](https://github.com/rijan-poudel?tab=repositories) and [GitHub contribution history](https://github.com/rijan-poudel).
 
 ## Get in touch
